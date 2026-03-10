@@ -2,7 +2,7 @@
 
 > A multi-agent AI system that independently searches the web, scrapes real sources, and synthesizes a fully cited research brief — from a single natural language query.
 
-**Live Demo → [research-agent.streamlit.app](https://research-agent.streamlit.app)**
+**Live Demo → [research-agent.streamlit.app](https://innoiraassessment-kq7ewwo96mnd5xzxcotss7.streamlit.app)**
 
 ---
 
